@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: import.meta.env.VITE_API_URL || 'https://social-network-gkklje4qz-zeeshan-cc3d.vercel.app/v1/,
+  baseURL: import.meta.env.VITE_API_URL,
   withCredentials: true,
 });
 

@@ -14,16 +14,13 @@ const app = express();
 //middlewares
 // Enhanced CORS configuration
 const allowedOrigins = (process.env.FRONTEND_URL || 'https://social-network-app-b34g.vercel.app/')
-    .split(',')
-    .map((o) => o.trim().replace(/\/$/, ''))
-    .filter(Boolean)
-    .concat(['http://localhost:5173', 'http://127.0.0.1:5173', 'http://localhost:5174', 'http://127.0.0.1:5174']);
+    // .split(',')
+    // .map((o) => o.trim().replace(/\/$/, ''))
+    // .filter(Boolean)
+    // .concat(['http://localhost:5173', 'http://127.0.0.1:5173', 'http://localhost:5174', 'http://127.0.0.1:5174']);
 
 app.use(cors({
-    origin: (origin, cb) => {
-        if (!origin || allowedOrigins.includes(origin)) return cb(null, true);
-        return cb(new Error('Not allowed by CORS'));
-    },
+    origin: allowedOrigins,
     credentials: true,
     methods: ['GET', 'POST', 'PUT', 'DELETE', 'PATCH', 'OPTIONS'],
     allowedHeaders: ['Content-Type', 'Authorization', 'Cookie'],

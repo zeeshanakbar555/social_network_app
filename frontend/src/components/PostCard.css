@@ -1,0 +1,245 @@
+.post-card {
+    animation: fadeIn 0.3s ease-out;
+}
+
+.post-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 1rem;
+}
+
+.post-author {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.post-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid var(--primary-500);
+}
+
+.post-username {
+    font-weight: 600;
+    color: var(--text-primary);
+}
+
+.post-username.clickable {
+    cursor: pointer;
+    transition: color 0.2s;
+}
+
+.post-username.clickable:hover {
+    color: var(--primary-color);
+    text-decoration: underline;
+}
+
+.post-username-row {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    flex-wrap: wrap;
+}
+
+.follower-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.125rem 0.5rem;
+    font-size: 0.75rem;
+    font-weight: 600;
+    background: linear-gradient(135deg, rgba(168, 85, 247, 0.15) 0%, rgba(236, 72, 153, 0.15) 100%);
+    color: #a855f7;
+    border-radius: 12px;
+    border: 1px solid rgba(168, 85, 247, 0.3);
+}
+
+.post-time {
+    font-size: 0.875rem;
+    color: var(--text-muted);
+}
+
+.post-content {
+    margin-bottom: 1rem;
+}
+
+.post-content p {
+    color: var(--text-secondary);
+    line-height: 1.6;
+    margin-bottom: 1rem;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+    border-top: 1px solid var(--border-color);
+}
+
+.post-image {
+    width: 100%;
+    max-height: 500px;
+    object-fit: cover;
+    border-radius: var(--radius-md);
+    margin-top: 1rem;
+}
+
+/* Post Actions - Like and Comment Buttons */
+.post-actions {
+    display: flex;
+    gap: 0.75rem;
+    align-items: center;
+}
+
+.action-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.5rem 1rem;
+    background: var(--bg-tertiary);
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-md);
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.action-btn:hover {
+    background: var(--bg-hover);
+    border-color: var(--primary-400);
+    color: var(--text-primary);
+    transform: translateY(-2px);
+}
+
+.action-btn.liked {
+    color: var(--accent-500);
+    border-color: var(--accent-500);
+}
+
+.action-icon {
+    font-size: 1.25rem;
+}
+
+/* Responsive Breakpoints */
+
+/* Extra Small Screens (300px - 374px) */
+@media (max-width: 374px) {
+    .post-card {
+        font-size: 0.875rem;
+    }
+
+    .post-header {
+        margin-bottom: 0.625rem;
+    }
+
+    .post-author {
+        gap: 0.5rem;
+    }
+
+    .post-avatar {
+        width: 44px;
+        height: 44px;
+    }
+
+    .post-username {
+        font-size: 0.875rem;
+    }
+
+    .post-time {
+        font-size: 0.75rem;
+    }
+
+    .post-content p {
+        font-size: 0.875rem;
+        line-height: 1.5;
+    }
+
+    .post-image {
+        max-height: 250px;
+    }
+
+    .post-actions {
+        gap: 0.5rem;
+    }
+
+    .action-btn {
+        padding: 0.375rem 0.625rem;
+        font-size: 0.75rem;
+        gap: 0.375rem;
+    }
+
+    .action-icon {
+        font-size: 1rem;
+    }
+
+    .follower-badge {
+        font-size: 0.625rem;
+        padding: 0.0625rem 0.25rem;
+    }
+}
+
+/* Small Mobile (375px - 767px) */
+@media (min-width: 375px) and (max-width: 767px) {
+    .post-header {
+        margin-bottom: 0.75rem;
+    }
+
+    .post-avatar {
+        width: 48px;
+        height: 48px;
+    }
+
+    .post-username {
+        font-size: 0.9375rem;
+    }
+
+    .post-content p {
+        font-size: 0.9375rem;
+    }
+
+    .post-image {
+        max-height: 350px;
+    }
+
+    .action-btn {
+        padding: 0.375rem 0.75rem;
+        font-size: 0.8125rem;
+    }
+
+    .follower-badge {
+        font-size: 0.6875rem;
+        padding: 0.0625rem 0.375rem;
+    }
+}
+
+/* Tablet (768px - 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+    .post-avatar {
+        width: 56px;
+        height: 56px;
+    }
+
+    .post-image {
+        max-height: 450px;
+    }
+
+    .action-btn {
+        padding: 0.4375rem 0.875rem;
+    }
+}
+
+/* Desktop (1025px+) */
+@media (min-width: 1025px) {
+    .post-header {
+        margin-bottom: 1.25rem;
+    }
+
+    .post-content {
+        margin-bottom: 1.25rem;
+    }
+
+    .post-image {
+        max-height: 600px;
+    }
+}

@@ -13,7 +13,7 @@ const app = express();
 
 //middlewares
 // Enhanced CORS configuration
-const allowedOrigins = (process.env.FRONTEND_URL || '')
+const allowedOrigins = (process.env.FRONTEND_URL || 'https://social-network-app-b34g.vercel.app/')
     .split(',')
     .map((o) => o.trim().replace(/\/$/, ''))
     .filter(Boolean)
